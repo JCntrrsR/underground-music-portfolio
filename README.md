@@ -1,6 +1,6 @@
 # Ritmos de la Calle
 
-> **Curated public portfolio version.** This repository is a sanitized, non-production showcase extracted from the private source (`UNDERGROUND_MUSIC`). It intentionally excludes infrastructure, configuration, credentials, and internal history.
+> **Curated public portfolio version.** This repository is a sanitized, non-production showcase extracted from 1 private source repositoryy. It intentionally excludes infrastructure, configuration, credentials, and internal history.
 
 **Chilean underground music collective platform**
 
@@ -31,7 +31,6 @@ React · TypeScript · Vite · PWA
 - Typed TypeScript architecture with reusable component system
 - Client-first product experience with service abstractions for future backends
 - Modern build tooling and code-quality conventions
-- Verified with tests where included in this showcase
 
 ## Portfolio Context
 
