@@ -1,4 +1,4 @@
-# UNDERGROUND_MUSIC
+# underground-music-portfolio
 
 > 🇬🇧 Also available in English: [README.md](./README.md)
 
@@ -6,7 +6,7 @@ Plataforma frontend moderna para un colectivo de música underground chilena, en
 
 ## Overview
 
-**UNDERGROUND_MUSIC** (presentado en la app como **Ritmos de la Calle**) es una aplicación web SPA construida con React + TypeScript para representar y escalar un ecosistema de música urbana.
+**underground-music-portfolio** (presentado en la app como **Ritmos de la Calle**) es una aplicación web SPA construida con React + TypeScript para representar y escalar un ecosistema de música urbana.
 
 El proyecto combina:
 - un sitio público del colectivo,
@@ -96,7 +96,7 @@ La arquitectura es modular y orientada a componentes:
 ```bash
 # 1) Clonar repositorio
 git clone <tu-repo-url>
-cd UNDERGROUND_MUSIC
+cd underground-music-portfolio
 
 # 2) Instalar dependencias
 npm install
@@ -128,7 +128,7 @@ Aplicación disponible normalmente en `http://localhost:5173`.
 ## Project Structure
 
 ```text
-UNDERGROUND_MUSIC/
+underground-music-portfolio/
 ├─ public/                 # Manifest, service worker y assets estáticos
 ├─ src/
 │  ├─ components/          # Módulos UI por dominio
